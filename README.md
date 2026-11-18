@@ -6,20 +6,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/xinghua) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-杏花云（XingHua）提供 **VLESS 协议**节点与通用订阅，套餐按流量额度和设备数量区分。轻量年付套餐为 **¥12/年、50GB/月**，折合 **¥1/月**；按月购买从 **¥3/月、200GB/月**起，最高档为 **1000GB/月**。另有 **¥20/1000GB** 的一次性流量包，**有效期为 365 天**。
-
 > [!NOTE]
 > **30 秒看懂杏花云(XingHua)**
 >
-> - **最低年付**：年付-50G 为 ¥12/年、50GB/月，折合 ¥1/月；年付-100G 为 ¥24/年、100GB/月。
-> - **月付套餐**：轻量版 ¥3/月、200GB；标准版 ¥6/月、500GB；专业版 ¥10/月、1000GB。
-> - **一次性流量包**：¥20、总流量 1000GB，365 天有效，支持 3 台设备，用完或到期即止。
-> - **专属优惠码**：`eoht` 享 8 折，适用套餐及其他条件以结算页为准。
-> - **协议与订阅**：全部套餐使用 VLESS，支持通用订阅；套餐标注不限速，设备限制为 2 至 5 台。
-> - **支付方式**：支付宝、微信支付、USDT。
+> [访问官网](https://eoht.net/serve/airport/xinghua) · [查看套餐与优惠码](https://eoht.net/serve/airport/xinghua#xinghua-vpn-plans) · [查看套餐常见问题](https://eoht.net/serve/airport/xinghua#xinghua-faq) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠码](https://eoht.net/serve/airport/xinghua#xinghua-vpn-plans) · [查看套餐常见问题](https://eoht.net/serve/airport/xinghua#xinghua-faq) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：年付 ¥12、50GB/月，需一次支付全年费用；轻量版 ¥3/月、200GB/月。
+> - **流量包限制**：一次性 ¥20、1000GB 总流量，**365 天有效，用完或到期即止**，限 3 台设备，不按月刷新。
+> - **使用与优惠**：全部套餐使用 VLESS，通用订阅可导入兼容客户端；套餐设备限制为 2 至 5 台。`eoht` 享 8 折，适用套餐与其他条件以结算页为准。
 >
+
+杏花云（XingHua）提供 **VLESS 协议**节点与通用订阅，套餐按流量额度和设备数量区分。轻量年付套餐为 **¥12/年、50GB/月**，折合 **¥1/月**；按月购买从 **¥3/月、200GB/月**起，最高档为 **1000GB/月**。另有 **¥20/1000GB** 的一次性流量包，**有效期为 365 天**。
 
 <a id="xinghua-official-website"></a>
 
