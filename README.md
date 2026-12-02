@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂杏花云(XingHua)**
 >
-> [访问官网](https://eoht.net/serve/airport/xinghua) · [查看套餐与优惠码](https://eoht.net/serve/airport/xinghua#xinghua-vpn-plans) · [查看套餐常见问题](https://eoht.net/serve/airport/xinghua#xinghua-faq) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/xinghua" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/xinghua#xinghua-vpn-plans) · [查看套餐常见问题](https://eoht.net/serve/airport/xinghua#xinghua-faq) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付 ¥12、50GB/月，需一次支付全年费用；轻量版 ¥3/月、200GB/月。
 > - **流量包限制**：一次性 ¥20、1000GB 总流量，**365 天有效，用完或到期即止**，限 3 台设备，不按月刷新。
